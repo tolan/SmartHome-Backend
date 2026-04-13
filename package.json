@@ -36,7 +36,7 @@
         "ioredis": "^4.28.5",
         "jsonwebtoken": "^8.5.1",
         "moleculer": "^0.14.19",
-        "moleculer-db": "^0.8.17",
+        "moleculer-db": "^0.9.0",
         "moleculer-db-adapter-mongo": "^0.4.14",
         "moleculer-web": "^0.10.4",
         "redlock": "^4.2.0",
